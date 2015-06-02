@@ -1,6 +1,6 @@
 # dbmigrate
 ## 2.5.22 (June 2015)
-   - Fatal bug in dbmigrate fixed:
+   - Fatal bug in dbmigrate fixed (Bug affects version 2.5.19 - 2.5.21):
 DBVersionMeta.toSQLDelete() + UpdateVersionScriptVisitor.deleteVersion()
 could execute wrong sql statement. effect: busy-lock remains in db_Version table
 exception:
