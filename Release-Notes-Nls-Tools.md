@@ -1,6 +1,6 @@
 # nlsTools
 
-  - NLSTools have been moved to their own project and will be maintained at [nlstools](http://code.google.com/p/nlstools/)
+  - NLSTools have been moved to their own project and will be maintained at [nlstools](https://github.com/viaboxxsystems/nlstools)
 
 ## 2.4.0 (29.12.2010)
 
