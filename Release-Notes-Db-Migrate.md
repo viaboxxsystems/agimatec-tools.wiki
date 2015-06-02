@@ -1,4 +1,11 @@
 # dbmigrate
+## 2.5.22 (June 2015)
+   - Fatal bug in dbmigrate fixed:
+DBVersionMeta.toSQLDelete() + UpdateVersionScriptVisitor.deleteVersion()
+could execute wrong sql statement. effect: busy-lock remains in db_Version table
+exception:
+ERROR dbmigrate.util.BusyLocker - Failed to delete busy-lock
+org.postgresql.util.PSQLException: No value specified for parameter 2.
 
 ## 2.5.19 (Okt 2014)
 
