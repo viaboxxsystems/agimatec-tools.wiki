@@ -1,6 +1,6 @@
 # dbmigrate
 ## 2.5.23 (June 2015)
-   - auto-create lock table db_miglock (optional)
+   - auto-create lock table db_miglock (optional) for parallel execution (e.g. clustered environments)
    - Fatal bug in dbmigrate fixed (Bug affects version 2.5.19 - 2.5.22):
 DBVersionMeta.toSQLDelete() + UpdateVersionScriptVisitor.deleteVersion()
 could execute wrong sql statement. effect: busy-lock remains in db_Version table
