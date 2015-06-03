@@ -26,7 +26,7 @@ You can
 
 ## What's new?
 
-  - ReleaseNotes
+  - [ReleaseNotes](Release-Notes)
 
 # Building the project with Maven2
 
