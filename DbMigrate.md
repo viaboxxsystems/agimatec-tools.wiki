@@ -87,7 +87,7 @@ The DatabaseSchemaChecker gets
 ![agimatec-tools-a](https://cloud.githubusercontent.com/assets/370653/7972835/0bbbdc8e-0a50-11e5-818f-3784b6a5dbdb.jpg)
 
   - InvokerTool
-  - [DDLParserTool](DDLParserTool)
+  - [DDLParserTool](DDL-Parser-Tool)
   - DbUnitDumpTool
   - DbUnitSetupTool
   - HistoryGeneratorTool
