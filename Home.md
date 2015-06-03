@@ -7,7 +7,7 @@ You can find the latest version on maven-central:
 
 agimatec-tools contains 3 frameworks, more or less independent of each other:
 
-  - [DBMigrate](dbmigrate), if you need a framework for database migration or other tools contained in dbmigrate (e.g. sql script execution, schema transformation, code generation sql->java) (see [Why use dbmigrate and who can use it](DBMigrateWhy))
+  - [DBMigrate](dbmigrate), if you need a framework for database migration or other tools contained in dbmigrate (e.g. sql script execution, schema transformation, code generation sql->java) (see [Why use dbmigrate and who can use it](DBMigrate Why))
 
  - [DBImport](dbimport), if you need to import data from excel, csv, fixed-length, xml files/streams
  
