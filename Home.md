@@ -22,7 +22,7 @@ You can
   - use annomark, but this requires dbmigrate in the classpath as well (because annomark uses some common-utility classes from dbmigrate)
 
 
-<img src="http://agimatec-tools.googlecode.com/svn/wiki/Schema.png"/>
+![Overview](https://cloud.githubusercontent.com/assets/370653/7972575/e270d368-0a4d-11e5-9045-fc329dec0102.png)
 
 ## What's new?
 
@@ -32,4 +32,4 @@ You can
 
 [[Build Agimatec Tools|How to build agimatec-tools]]
 
-http://agimatec-tools.googlecode.com/svn/wiki/agimatec-tools-small.jpg
+![Interoperation and files](https://cloud.githubusercontent.com/assets/370653/7972564/c478de28-0a4d-11e5-9182-5ff405e1f8c4.jpg)
