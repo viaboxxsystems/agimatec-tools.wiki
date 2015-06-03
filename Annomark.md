@@ -13,7 +13,8 @@ With the templates already provided, you can:
   - generate [Dozer](http://dozer.sourceforge.net/documentation/gettingstarted.html)-Mappings for the Transfer-Objects (template: dozer-mapping.ftl)
   - generate xml-beaninfos for the [agimatec-validation framework](http://code.google.com/p/agimatec-validation/) from javax.persistence annotations.
 
-http://agimatec-tools.googlecode.com/svn/wiki/agimatec-tools-c.jpg
+
+![agimatec-tools-c](https://cloud.githubusercontent.com/assets/370653/7972800/cce94460-0a4f-11e5-8262-a0b4b896f2f1.jpg)
 
 **Hint:* the entity classes with javax.persistence-annotations can be generated 
 with the CatalogGeneratorTool from your sql schema (template ejb3-prototype.ftl).*
