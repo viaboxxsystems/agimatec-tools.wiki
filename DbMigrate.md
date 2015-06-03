@@ -2,7 +2,7 @@
 
 # Introduction
 
-Excursion: [Why use dbmigrate and who can use it?](DBMigrateWhy)
+Excursion: [Why use dbmigrate and who can use it?](DBMigrate Why)
 
 You can use the dbmigrate tool to manage the creation and evolution of one or more databases. It supports postgres, mysql and oracle explicitly, but should run with any JDBC database. With this tool, you can set up a project with scripts (e.g. SQL) to create the database and put upgrade scripts into another directory to upgrade to a newer schema version. 
 
