@@ -2,7 +2,7 @@
 
 # Introduction
 
-## = Motivation for the DDLParserTool
+## Motivation for the DDLParserTool
 
 Most ER-Modelling-Tools or UML-Tools support to generate an SQL file with table definitions. The XMI/XML format supported by these tools - if the tool you are using is supporting it - is rather complex. The proprietary format is often undocumented.
 *We are using [DeZign](http://www.datanamic.com/dezign/index.html) to model our databases.*
