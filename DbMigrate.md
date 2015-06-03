@@ -78,11 +78,13 @@ The DatabaseSchemaChecker gets
 
 ## !AutoMigrationTool
 
-http://agimatec-tools.googlecode.com/svn/wiki/agimatec-tools-b.jpg
+
+![agimatec-tools-b](https://cloud.githubusercontent.com/assets/370653/7972829/0047a838-0a50-11e5-84dd-2ea665428177.jpg)
 
 ## Other Tools (code generation, transformation) contained in dbmigrate.jar
 
-http://agimatec-tools.googlecode.com/svn/wiki/agimatec-tools-a.jpg
+
+![agimatec-tools-a](https://cloud.githubusercontent.com/assets/370653/7972835/0bbbdc8e-0a50-11e5-818f-3784b6a5dbdb.jpg)
 
   - InvokerTool
   - [DDLParserTool](DDLParserTool)
