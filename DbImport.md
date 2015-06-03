@@ -20,4 +20,4 @@ Some of the utility classes are designed for simple usage from within groovy.
 # Documentation
 
   - [JavaDoc ](http://agimatec-tools.googlecode.com/svn/trunk/javadoc/dbimport/index.html)
-  - [Examples](DBImportExample)
+  - [Examples](DbImport Example)
