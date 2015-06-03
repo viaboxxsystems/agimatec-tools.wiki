@@ -10,7 +10,9 @@ org.postgresql.util.PSQLException: No value specified for parameter 2.
 
 ## 2.5.19 (Okt 2014)
 
-  - lock-busy: prevent parallel execution. More information, see [## 2.5.18 (Sept 2014)
+  - lock-busy: prevent parallel execution. 
+
+## 2.5.18 (Sept 2014)
 
   - DatabaseSchemaChecker: support check on unnamed foreign keys. log info when "on delete" rule not equal
   - dependencies: update version of junit, log4j, slf4j, xstream, commons-net, joda-time
