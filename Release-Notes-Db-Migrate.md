@@ -1,4 +1,9 @@
 # dbmigrate
+
+## 2.5.34 (March 2016)
+  - support for postgres column types "timestamptz" and "timetz" (reading from JDBC catalog) 
+  - support for postgres column datatype "timestamp with time zone", "time with time zone" (parsing SQL scripts)
+
 ## 2.5.23 (June 2015)
    - auto-create lock table db_miglock (optional) for parallel execution (e.g. clustered environments)
    - Fatal bug in dbmigrate fixed (Bug affects version 2.5.19 - 2.5.22):
